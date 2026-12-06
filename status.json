@@ -2,11 +2,10 @@
  "free_available": false,
  "plans_available": [
   "starter",
-  "basic",
-  "standard"
+  "basic"
  ],
- "checked_at": 1796553135,
+ "checked_at": 1796553434,
  "last_notify": 1795174634,
- "last_paid_note": "starter,basic,standard",
+ "last_paid_note": "starter,basic",
  "free_tier_removed": true
 }
